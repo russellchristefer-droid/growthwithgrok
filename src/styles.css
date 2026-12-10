@@ -31,10 +31,7 @@
     line-height: 1.55;
     min-height: 100%;
     text-rendering: optimizeLegibility;
-    background:
-      radial-gradient(ellipse 55% 42% at 100% -8%, #d7ecec 0%, transparent 62%),
-      radial-gradient(ellipse 40% 36% at -10% 110%, #d5e7ea 0%, transparent 60%),
-      var(--color-paper);
+    background: var(--color-paper);
     overflow-x: clip;
     padding-bottom: env(safe-area-inset-bottom);
   }

@@ -90,14 +90,14 @@ export function GrowthPlate() {
 export function Field() {
   return (
     <svg className="pointer-events-none fixed inset-0 -z-10 h-full w-full" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden>
-      <g fill="none" stroke="#163038" strokeOpacity="0.07">
+      <g fill="none" stroke="#163038" strokeOpacity="0.045">
         <ellipse cx="1180" cy="120" rx="420" ry="260" />
         <ellipse cx="1180" cy="120" rx="300" ry="186" />
         <ellipse cx="1180" cy="120" rx="180" ry="112" />
         <ellipse cx="80" cy="820" rx="360" ry="220" />
         <ellipse cx="80" cy="820" rx="220" ry="134" />
       </g>
-      <g fill="none" stroke="#0c5c62" strokeOpacity="0.16">
+      <g fill="none" stroke="#0c5c62" strokeOpacity="0.08">
         <ellipse cx="1180" cy="120" rx="88" ry="54" />
         <ellipse cx="80" cy="820" rx="90" ry="56" />
       </g>

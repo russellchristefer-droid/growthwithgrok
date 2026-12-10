@@ -30,8 +30,8 @@ const rules: Rule[] = [
     id: "order",
     group: "PhD",
     label: "Where to look, in order",
-    hint: "Original study, official page, review, news, posts. If you cannot open it, write missing.",
-    add: "Known: look it up first. Order: original study, official page, review, news, posts. If you cannot open it, write missing.",
+    hint: "Name the page, the date, what was measured, and who it does not cover. A number stays inside that group.",
+    add: "Known: name the page, the date, what it measured, and who it does not cover. If you cannot open it, write missing.",
     test: /\b(original|official|look it up|look up|write missing)\b/i,
   },
   {
@@ -54,7 +54,7 @@ const rules: Rule[] = [
     id: "against",
     group: "Doctorate",
     label: "The case against you",
-    hint: "The strongest case for the other path, and whether a source you can open supports it.",
+    hint: "Use Grok as an examiner. The strongest case for the other path, tied to a page you can open.",
     add: "Against: the strongest case for the other path, and whether a source you can open supports it.",
     test: /\b(against|strongest case)\b/i,
   },
@@ -70,7 +70,7 @@ const rules: Rule[] = [
     id: "open",
     group: "Above",
     label: "You open one source",
-    hint: "No title does this part. If the line does not match the page, the line is wrong.",
+    hint: "Grok can draft the test. It cannot open the page. If the line does not match the page, the line is wrong.",
     add: "I will open one source before I trust a number.",
     test: /\b(open one source|i will open)\b/i,
   },
@@ -173,7 +173,7 @@ Known: look it up. Order: original study, official page, review, news, posts. If
     label: "A defense",
     text: `Question: should I leave a stable job for a smaller one that pays less but fits my hours, if I can cover rent for six months?
 Who: me. Years: as of this month.
-Known: look up job changes, income, and hours. Order: original study, official page, review, news, posts. If you cannot open it, write missing. Mark each line finding or guess.
+Known: look up job changes and hours, not a pay table. Name the page, the date, what it measured, and who it does not cover. If you cannot open it, write missing. Mark each line finding or guess.
 Stakes: the hard part to undo is the pay cut. Who else: the person who shares the rent. I choose by the end of this month.
 Against: the strongest case for staying, and whether a source you can open supports it.
 What would change the verdict: the fact that would make me switch.`,

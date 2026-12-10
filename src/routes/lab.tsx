@@ -10,6 +10,20 @@ export const Route = createFileRoute("/lab")({
 
 const groups = ["PhD", "Doctorate", "Above", "Both ways"] as const;
 
+const craft: Record<(typeof groups)[number], string> = {
+  PhD: "The researcher",
+  Doctorate: "The examiner",
+  Above: "The life you live",
+  "Both ways": "Ask it from both sides",
+};
+
+const reading: Record<string, string> = {
+  "Not a question yet": "Not yet a question someone could prove wrong.",
+  PhD: "A researcher could mark this wrong. The defense, and the step you live, are still missing.",
+  Doctorate: "The claim can lose. You have not yet named the step only you can take.",
+  "Above a doctorate": "The draft is complete. You still open the page, and you still take the step.",
+};
+
 function LabPage() {
   const [text, setText] = useState(labSeeds[1].text);
   const [copied, setCopied] = useState(false);
@@ -38,7 +52,7 @@ function LabPage() {
         <p className="text-xs font-semibold uppercase tracking-widest text-mark">Lab</p>
         <h1 className="mt-2 font-display text-4xl font-semibold tracking-tight sm:text-5xl">Put the real question on the bench.</h1>
         <p className="mt-3 text-lg leading-relaxed text-muted">
-          The bench marks the height. A PhD ask can be wrong. A doctorate can lose. Above that, you open one source and you do not ask it to choose. Nothing here is sent.
+          The bench reads the height the way the three jobs do. A researcher fences the number. An examiner lets the claim lose. Above that, you open one page and you take a step you can undo. Nothing here is sent.
         </p>
       </header>
 
@@ -83,6 +97,7 @@ function LabPage() {
             <div>
               <p className="text-xs font-semibold uppercase tracking-widest text-mark">Height</p>
               <h2 className="mt-1 font-display text-3xl font-semibold tracking-tight">{height}</h2>
+              <p className="mt-2 max-w-sm text-sm leading-relaxed text-muted">{reading[height]}</p>
             </div>
           </div>
           {costume ? (
@@ -92,7 +107,7 @@ function LabPage() {
           ) : null}
           <div className="mt-4 flex flex-col gap-5">
             {groups.map((group) => (
-              <Group key={group} name={group} hits={hits.filter((hit) => hit.group === group)} onAdd={add} />
+              <Group key={group} name={group} craft={craft[group]} hits={hits.filter((hit) => hit.group === group)} onAdd={add} />
             ))}
           </div>
         </div>
@@ -118,10 +133,19 @@ function LabPage() {
   );
 }
 
-function Group({ name, hits, onAdd }: { name: string; hits: RubricHit[]; onAdd: (line: string) => void }) {
+function Group({ name, craft, hits, onAdd }: { name: string; craft: string; hits: RubricHit[]; onAdd: (line: string) => void }) {
+  const held = hits.filter((hit) => hit.hit).length;
   return (
     <section>
-      <h3 className="text-xs font-semibold uppercase tracking-widest text-muted">{name}</h3>
+      <h3 className="flex items-baseline justify-between gap-3 text-xs font-semibold uppercase tracking-widest text-muted">
+        <span>
+          {name}
+          <span className="ml-2 normal-case tracking-normal text-ink">{craft}</span>
+        </span>
+        <span className="tabular-nums">
+          {held}/{hits.length}
+        </span>
+      </h3>
       <ul className="mt-2 flex flex-col">
         {hits.map((hit) => (
           <li key={hit.id} className="border-t border-line py-3">

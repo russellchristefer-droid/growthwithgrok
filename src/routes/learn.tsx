@@ -28,7 +28,7 @@ function Learn() {
           <p className="text-xs font-semibold uppercase tracking-widest text-mark">Lessons done</p>
           <p className="mt-2 font-display text-3xl font-semibold tracking-tight">You can ask this way every time.</p>
           <p className="mt-2 max-w-2xl text-base leading-relaxed text-muted">
-            For a choice: pros, cons, and a middle option with a date. For the truth: a real question, sources in order, what could be wrong, and one link you opened.
+            For a choice: both sides, then one step you can undo, with a date. For a fact: think like a researcher, then an examiner, then open the page yourself. A number stays inside the group that was measured.
           </p>
         </section>
       ) : null}
@@ -54,16 +54,29 @@ function Learn() {
       </section>
 
       <div className="flex flex-col gap-12">
-        <div className="flex flex-col gap-2">
-          <p className="text-xs font-semibold uppercase tracking-widest text-mark">Not part of the required course</p>
-          <h2 className="font-display text-4xl font-semibold tracking-tight">Lessons</h2>
-          <p className="max-w-2xl text-sm leading-relaxed text-muted">
-            These lessons are extra. They are not part of the required course at{" "}
+        <div className="flex flex-col gap-4">
+          <h2 className="font-display text-4xl font-semibold tracking-tight">Catalog</h2>
+          <p className="max-w-2xl text-base leading-relaxed text-muted">
+            Start at 01. The lessons teach three ways to use Grok. The researcher keeps a number inside the group that was measured. The examiner lets the answer be “stay.” The person who has to live the choice opens the page and takes one step that can be undone. Published by XDruid-I ALPHA LLC. The lessons at{" "}
             <a href="https://learn.grok.com/" className="underline" target="_blank" rel="noopener noreferrer">
               learn.grok.com
             </a>
-            . Start at 01. Each lesson shows the same five lines in plainer pieces, so you can practice the premium answer before you send it.
+            are published separately.
           </p>
+          <div className="grid gap-3 sm:grid-cols-3">
+            <article className="rounded-card border border-line bg-card px-4 py-4">
+              <p className="text-xs font-semibold uppercase tracking-widest text-mark">PhD</p>
+              <p className="mt-2 text-sm leading-relaxed text-ink">The researcher. In January 2024, median time with an employer was 3.9 years for U.S. wage and salary workers. That is not your offer.</p>
+            </article>
+            <article className="rounded-card border border-line bg-card px-4 py-4">
+              <p className="text-xs font-semibold uppercase tracking-widest text-mark">Doctorate</p>
+              <p className="mt-2 text-sm leading-relaxed text-ink">The examiner. The UK four-day week pilot kept full pay, and staff leaving fell 57 percent. That is not a reason to take a pay cut.</p>
+            </article>
+            <article className="rounded-card border border-line bg-card px-4 py-4">
+              <p className="text-xs font-semibold uppercase tracking-widest text-mark">Above</p>
+              <p className="mt-2 text-sm leading-relaxed text-ink">The person who lives it. Do not resign to “try” the hours. A real test keeps the old pay, in writing, for 30 days.</p>
+            </article>
+          </div>
         </div>
         {tracks.map((track) => (
           <section key={track.id} aria-labelledby={`track-${track.id}`}>

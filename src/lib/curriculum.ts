@@ -49,19 +49,19 @@ export const tracks: Track[] = [
   {
     id: "method",
     title: "Start here",
-    blurb: "Hard questions, grown the slow way. A checkable answer, then the season you look again.",
+    blurb: "Three ways to use Grok: the researcher, the examiner, then the person who has to live the choice.",
     courseIds: ["inquiry", "talk"],
   },
   {
     id: "foundations",
     title: "How a reply is built",
-    blurb: "What Grok does with your message, so those two asks keep working.",
+    blurb: "What Grok does with a message, so the researcher and the examiner still hold on the second turn.",
     courseIds: ["turn", "four", "steer"],
   },
   {
     id: "judgment",
     title: "Check the answer",
-    blurb: "How to spot a shaky answer, and the other tools you can use.",
+    blurb: "You open the page. If the line does not match it, the line is wrong.",
     courseIds: ["truth", "desk"],
   },
 ];
@@ -420,7 +420,7 @@ export const courses: Course[] = [
     id: "truth",
     num: "06",
     title: "Truth",
-    summary: "Ask it to look, label what is shaky, and push on the confident parts.",
+    summary: "Ask it to look, then fence the number. A 2022 tenure figure is not the January 2024 one, and a study that kept full pay does not cover a pay cut.",
     outcomes: [
       "Tell Grok to search when the fact is current.",
       "Separate confirmed, reported, and inferred.",
@@ -658,7 +658,7 @@ export const courses: Course[] = [
     id: "talk",
     num: "02",
     title: "Pros, cons, middle",
-    summary: "When you need a choice: both sides, then one option you can do, with a date to check it.",
+    summary: "Both sides of a choice, then one step you can undo, with a date. Shorter hours looked better in the studies that kept the paycheck.",
     outcomes: [
       "Stop asking “should I?” when you need both sides and a plan.",
       "Ask Grok to look things up, instead of asking it to sound like an expert.",
@@ -820,7 +820,7 @@ End with one line: what would make me change the middle option.`,
     id: "inquiry",
     num: "01",
     title: "Hard questions",
-    summary: "A PhD question, a doctorate defense, then the part no degree can do: you open one source and you come back.",
+    summary: "Use Grok as a researcher, then an examiner, then as the person who has to live the choice. You open one source and you come back.",
     outcomes: [
       "Tell a PhD ask from a costume that only says “PhD-level.”",
       "Add the defense: stakes, the case against you, and what would change the verdict.",
@@ -829,7 +829,7 @@ End with one line: what would make me change the middle option.`,
     lessons: [
       {
         id: "heights",
-        title: "PhD, a doctorate, and past that",
+        title: "Researcher, examiner, and the life you live",
         minutes: 6,
         blocks: [
           {

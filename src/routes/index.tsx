@@ -26,26 +26,33 @@ function Home() {
           <h1 className="max-w-4xl font-display text-5xl font-semibold leading-[0.95] tracking-tight sm:text-6xl">
             Growth with Grok
           </h1>
-          <p className="max-w-xl font-display text-2xl italic leading-snug text-ink">How to get a much better answer.</p>
-          <p className="max-w-xl text-base leading-relaxed text-muted">
-            Growth with Grok is a short guide for a hard question: a job, a move, a treatment, the money, or whether to stay. A much better answer is not a smoother voice. It is an answer you can check. It names the choice, what you could lose, where the facts came from, the strongest case against you, and one step you can undo.
+          <p className="max-w-xl font-display text-2xl leading-snug text-ink">How to get a much better answer.</p>
+          <p className="max-w-xl text-base leading-relaxed text-ink">
+            Published by XDruid-I ALPHA LLC. For a job, a move, a treatment, the money, or whether to stay. A much better answer is one you can check. It names the choice, what you could lose, where the facts came from, the strongest case against you, and one step you can undo.
           </p>
-          <p className="max-w-xl text-base leading-relaxed text-muted">
-            You get that answer by sending five plain lines. This guide is extra. It is from XDruid-I LLC, and it is separate from the lessons at{" "}
-            <a href="https://learn.grok.com/" className="underline" target="_blank" rel="noopener noreferrer">
-              learn.grok.com
-            </a>
-            .
-          </p>
-          <ol className="mt-2 flex max-w-xl flex-col gap-2 text-base leading-relaxed text-ink">
-            <li>Say the choice so the answer is allowed to be no.</li>
-            <li>Say what you could lose, who else it affects, and the date.</li>
-            <li>Tell it where to look. A study first, then the official page, a review, the news, then posts. A guess must be labeled a guess.</li>
-            <li>Ask for the strongest case against you.</li>
-            <li>Ask for one step you can undo, and the fact that would change your mind.</li>
+          <ol className="mt-1 flex max-w-xl list-none flex-col gap-2 text-base leading-relaxed text-ink">
+            <li>
+              <span className="mr-2 font-medium tabular-nums text-mark">01</span>Say the choice so the answer is allowed to be no.
+            </li>
+            <li>
+              <span className="mr-2 font-medium tabular-nums text-mark">02</span>Say what you could lose, who else it affects, and the date.
+            </li>
+            <li>
+              <span className="mr-2 font-medium tabular-nums text-mark">03</span>Tell it where to look. A study first, then the official page, a review, the news, then posts. Label a guess.
+            </li>
+            <li>
+              <span className="mr-2 font-medium tabular-nums text-mark">04</span>Ask for the strongest case against you.
+            </li>
+            <li>
+              <span className="mr-2 font-medium tabular-nums text-mark">05</span>Ask for one step you can undo, and the fact that would change your mind.
+            </li>
           </ol>
           <p className="max-w-xl text-base leading-relaxed text-muted">
-            Send the five lines below. Then open one page yourself. If a line does not match the page, the line is wrong. For a team on one hard question, use <Link to="/heavy" className="underline">Heavy</Link>.
+            Send those five lines. Then open one page yourself. If a line does not match the page, the line is wrong. For a team on one hard question, use <Link to="/heavy" className="underline">Heavy</Link>. The lessons at{" "}
+            <a href="https://learn.grok.com/" className="underline" target="_blank" rel="noopener noreferrer">
+              learn.grok.com
+            </a>{" "}
+            are separate.
           </p>
         </div>
         <GrowthPlate />
