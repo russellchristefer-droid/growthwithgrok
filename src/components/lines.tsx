@@ -25,7 +25,7 @@ const steps = [
     height: "PhD",
     title: "What is known",
     body: "Ask for what was measured, in order: original study, official page, review, news, then posts. If a page cannot be opened, that line says missing. A finding and a guess do not share a sentence.",
-    line: "Known: look up job changes, income, and hours from the last 15 years. If you cannot open it, write missing. Mark each line finding or guess.",
+    line: "Known: open the Bureau of Labor Statistics note on job tenure for January 2024, then the UK four-day week pilot that kept full pay. If a page will not open, write missing. A pay cut is not the same study as shorter hours at the same pay.",
     skip: "“Use inspiring stories” treats a blog like a study.",
   },
   {

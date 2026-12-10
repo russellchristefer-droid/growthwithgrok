@@ -56,7 +56,7 @@ function Home() {
           How good the answer can get
         </h2>
         <p className="max-w-2xl text-base leading-relaxed text-muted">
-          There are three heights. First, a question someone could prove wrong. Next, you include what you could lose, so the reply is allowed to tell you to stay. Last, you open one source yourself. A premium answer is that check, not a fancier voice.
+          There are three ways to use Grok, and each one is a real job of thinking. First, like a researcher: a number stays inside the group that was measured. Next, like an examiner: the reply is allowed to tell you to stay. Last, like the person who has to live it: you open one page, and you take only a step you can undo. A much better answer is that discipline, not a fancier voice.
         </p>
         <Heights open />
       </section>

@@ -13,6 +13,42 @@ Against: The strongest case for staying, and whether a source I can open support
 Middle: Try the new hours for 30 days. Do not quit yet. I look again on day 30.
 I will open one source before I trust a number. Do not choose for me. I will come back with what I did, and what the plan got wrong.`;
 
+const answers = [
+  {
+    name: "PhD",
+    craft: "The researcher",
+    rule: "Use Grok the way a reviewer uses a paper. A number belongs to the people who were measured. It becomes yours only if you are one of them.",
+    use: "Ask for the finding, the page, the date, what was measured, and who it leaves out. Do not ask it to sound educated.",
+    lines: [
+      "Finding. U.S. Bureau of Labor Statistics, January 2024. Wage and salary workers had been with their employer a median of 3.9 years, down from 4.1 years in January 2022. Measured: time already spent in the current job, across the country. Not measured: whether you should take a pay cut.",
+      "Finding, inside its fence. Autonomy, UK four-day week pilot, June to December 2022, published February 2023. About 2,900 workers at 61 companies kept full pay, and staff leaving fell 57 percent. A 2026 review in the Scandinavian Journal of Work, Environment & Health looked at shorter hours with pay kept, and most studies reported better balance and mental health.",
+      "The fence. Both pages study shorter hours at the same pay. Your offer pays less. A 15-year study of people who cut their pay for hours is not here. Missing. A researcher stops at that fence. A weak use of Grok jumps it and says “leave.”",
+    ],
+  },
+  {
+    name: "Doctorate",
+    craft: "The examiner, with the household books",
+    rule: "Use Grok the way a committee uses a defense. The claim has to be able to fail. The person who shares the cost gets a vote.",
+    use: "Give the hard-to-undo part, who else it hits, and the date. Then ask for the strongest case against you, tied to a page. If it cannot say “stay,” it is cheering, not examining.",
+    lines: [
+      "The claim “leave for the hours” fails. The hours evidence kept the paycheck. The pay cut is the part you cannot easily undo, and your partner shares the rent. Six months of covered rent is your cushion. It is not a result in those studies.",
+      "The strongest case for staying is that misuse. Taking the 57 percent, or the 3.9 years, as a reason to earn less staples a finding onto a life it did not measure. No opened page says the lower pay covers two people in month seven.",
+      "What would change the verdict: after month six, the lower pay does not cover your half of the rent, so you stay. Or the smaller job writes down 30 days at your current pay, so a trial is fair. Until one of those is true, the defense is “stay through March 31.”",
+    ],
+  },
+  {
+    name: "Above a doctorate",
+    craft: "The person who has to live it",
+    rule: "Use Grok the way a careful lead uses a draft. It can design the test. It cannot run the test, sign the notice, or sit with the person who shares the rent.",
+    use: "Ask for one step you can undo, the date you look again, and the fact that stops you. Then you open the page. If the line and the page disagree, the line is wrong.",
+    lines: [
+      "Do not resign. The test is 30 days of the new hours at the old pay, in writing. If the smaller job will not write that down, there is no test. Keep the stable job. Quitting first is not a trial. It is the outcome.",
+      "On day 30, put the offered pay next to the rent you share. Move only if that pay still covers both of you after the six months. That stop rule is the household’s, not Grok’s.",
+      "You open two pages yourself: the Bureau of Labor Statistics note of 11 October 2024, and Autonomy’s February 2023 pilot report. Come back with what they actually say. A reply that chose the job for you did the one part that was yours.",
+    ],
+  },
+] as const;
+
 const chapters = [
   { t: 0, name: "The aim", line: "One job, three heights. Each height keeps the lines from the one before it." },
   { t: 8.5, name: "Do not send this", line: "“Use PhD-level knowledge.” Nothing in it can be no. It only changes the voice." },
@@ -105,6 +141,30 @@ function ExamplePage() {
           </button>
         </div>
         <pre className="whitespace-pre-wrap px-4 py-4 font-sans text-sm leading-relaxed">{message}</pre>
+      </section>
+
+      <section className="flex flex-col gap-4">
+        <div className="max-w-2xl">
+          <h2 className="font-display text-2xl font-semibold tracking-tight">How to use Grok at each height</h2>
+          <p className="mt-2 text-sm leading-relaxed text-muted">
+            The job in the video is the worked case. Each height is a different job of thinking. The researcher fences the number. The examiner lets the claim fail. You run the only step that can be undone. The pages are real. The verdict is a sample, not advice about your job.
+          </p>
+        </div>
+        {answers.map((answer) => (
+          <article key={answer.name} className="rounded-card border border-line bg-card px-5 py-5">
+            <p className="text-xs font-semibold uppercase tracking-widest text-mark">{answer.name}</p>
+            <h3 className="mt-2 font-display text-2xl font-semibold tracking-tight">{answer.craft}</h3>
+            <p className="mt-3 text-base leading-relaxed text-ink">{answer.rule}</p>
+            <p className="mt-2 text-sm leading-relaxed text-muted">{answer.use}</p>
+            <ul className="mt-4 flex flex-col gap-2 border-t border-line pt-3">
+              {answer.lines.map((line) => (
+                <li key={line} className="text-sm leading-relaxed text-ink">
+                  {line}
+                </li>
+              ))}
+            </ul>
+          </article>
+        ))}
       </section>
       <p className="text-sm leading-relaxed text-muted">
         Music under the video: Bossa Nova Jazz by hitslab, via Pixabay.

@@ -15,7 +15,7 @@ const asks = [
     n: "03",
     name: "Look it up",
     rule: "Study first, then the official page, a review, the news, then posts.",
-    example: ["Look up job changes, pay, and hours for 15 years.", "If you cannot open the page, write missing."],
+    example: ["Open the 2024 job-tenure page, then the UK pilot that kept full pay.", "If the page will not open, write missing."],
   },
   {
     n: "04",

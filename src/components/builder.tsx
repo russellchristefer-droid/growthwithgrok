@@ -56,7 +56,7 @@ const parts: { id: string; label: string; ask: string; options: [Line, Line] }[]
       },
       {
         id: "climb",
-        text: "Known: look up job changes, income, and hours from the last 15 years. Order: original study, official page, review, news, posts. If you cannot open it, write missing.",
+        text: "Known: open the Bureau of Labor Statistics tenure note for January 2024, then the UK four-day week pilot that kept full pay. If a page will not open, write missing. A pay cut is not that study.",
         points: 1,
         why: "What was measured stays separate from the part no study can settle.",
       },

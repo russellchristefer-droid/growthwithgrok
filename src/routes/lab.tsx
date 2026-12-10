@@ -69,7 +69,7 @@ function LabPage() {
             value={text}
             onChange={(e) => setText(e.target.value)}
             rows={14}
-            className="min-h-72 w-full resize-y rounded-card border border-line bg-card px-4 py-3 text-base leading-relaxed text-ink outline-none"
+            className="min-h-72 w-full resize-y rounded-card border border-line bg-card px-4 py-3 text-base leading-relaxed text-ink"
             placeholder="Question: should I…"
           />
           <p className="text-sm text-muted">

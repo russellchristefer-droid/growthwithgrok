@@ -4,33 +4,33 @@ const heights = [
   {
     id: "phd",
     label: "PhD",
-    ask: "A question someone could prove wrong",
-    body: "Say who it is about, what you are comparing, and which years. A useful answer can be a direction, a size, or “not shown.” Then ask for the record: original study, official page, review, news, posts. A finding and a guess do not share a sentence.",
+    ask: "Think like a researcher",
+    body: "Use Grok the way a reviewer uses a paper. Say who it is about, what you are comparing, and which years. A useful answer can be a direction, a size, or “not shown.” A number stays inside the group that was measured. A finding and a guess do not share a sentence.",
     instead: "“Use PhD-level knowledge” only changes the voice. Nothing in it can be marked wrong.",
     paste: `Question: should I leave a stable job for a smaller one that pays less but fits my hours, if I can cover rent for six months?
-Known: look up job changes, income, and hours from the last 15 years. Order: original study, official page, review, news, posts. If you cannot open it, write missing. Mark each line finding or guess.`,
+Known: open the U.S. Bureau of Labor Statistics note on job tenure for January 2024, then the UK four-day week pilot that kept full pay. If a page will not open, write missing. Mark each line finding or guess. A pay cut is not the same study as shorter hours at the same pay.`,
   },
   {
     id: "doctorate",
     label: "Doctorate",
-    ask: "A case you are allowed to lose",
-    body: "A doctorate is not a longer essay. Add the stakes: what is hard to undo, who else is affected, and the date you must choose. Then the strongest case for the other path, and the fact that would change the verdict. If the reply cannot lose, it was not defended.",
+    ask: "Think like an examiner",
+    body: "Use Grok the way a committee uses a defense. Add what is hard to undo, who else pays for it, and the date. Then ask for the strongest case against you. If the reply cannot come back “stay,” or “do not,” it was not a defense. It was a speech.",
     instead: "“Write this like a doctorate” asks for longer words. A defense can come back “stay.”",
     paste: `Question: should I leave a stable job for a smaller one that pays less but fits my hours, if I can cover rent for six months?
 Stakes: the hard part to undo is the pay cut. Who else: the person who shares the rent. I have to choose by the end of this month.
-Known: look up job changes, income, and hours from the last 15 years. Order: original study, official page, review, news, posts. If you cannot open it, write missing. Mark each line finding or guess.
+Known: open the U.S. Bureau of Labor Statistics note on job tenure for January 2024, then the UK four-day week pilot that kept full pay. If a page will not open, write missing. Mark each line finding or guess. A pay cut is not the same study as shorter hours at the same pay.
 Against: the strongest case for staying, and whether a source you can open supports it.
 What would change the verdict: the fact that would make me stay, or leave.`,
   },
   {
     id: "above",
     label: "Above a doctorate",
-    ask: "The part you have to do yourself",
-    body: "Open one source yourself. If the line does not match the page, the line is wrong. Then do one move you can undo, and come back with what you actually did. A reply that sounds past every degree, and that you did not check, is a performance.",
+    ask: "Think like the person who must live it",
+    body: "Use Grok the way a careful lead uses a draft. It can design one step you can undo, the date you look again, and the fact that stops you. It cannot open the page, give the notice, or sit with the person who shares the cost. If the line does not match the page, the line is wrong.",
     instead: "“Give me a God-level answer” is the costume. The height is the page you opened and the step you took.",
     paste: `Question: should I leave a stable job for a smaller one that pays less but fits my hours, if I can cover rent for six months?
 Stakes: the hard part to undo is the pay cut. Who else: the person who shares the rent. I have to choose by the end of this month.
-Known: look up job changes, income, and hours from the last 15 years. Order: original study, official page, review, news, posts. If you cannot open it, write missing. Mark each line finding or guess.
+Known: open the U.S. Bureau of Labor Statistics note on job tenure for January 2024, then the UK four-day week pilot that kept full pay. If a page will not open, write missing. Mark each line finding or guess. A pay cut is not the same study as shorter hours at the same pay.
 Against: the strongest case for staying, and whether a source you can open supports it.
 Middle: a 30-day trial I can undo. What I will not do. The date I look again. What would make me switch.
 I will open one source before I trust a number. Do not choose for me. I will come back with what I did, and what the plan got wrong.`,

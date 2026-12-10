@@ -35,17 +35,17 @@ const steps = [
   {
     name: "Make them disagree in the open",
     body: "Ask them to work apart, then show where they do not agree. A single polished answer hides the fight. Agreement is not proof.",
-    example: "Worker A: stay. The pay page I opened is about firms with more than 500 people, not a shop of six. Finding. Worker B: try 30 days. I could not open a study on shorter hours and quitting. Missing. They split on whether six months of rent is enough. They do not pick for Maya.",
+    example: "Worker A: stay. The UK pilot kept full pay, so it does not cover Maya’s $18,000 cut. Finding. Worker B: the 3.9-year tenure figure is for the whole country in January 2024, not this shop. Finding. They agree the pages do not say “leave.” They do not pick for Maya.",
   },
   {
     name: "Every line is a finding or a guess",
     body: "Study, then the official page, a review, the news, then posts. If the page cannot be opened, the line says missing.",
-    example: "“People on shorter hours quit less.” Guess. The review named a 2019 paper, and that page would not open. Missing. It is not a finding.",
+    example: "“People on shorter hours quit less.” Finding only where pay was kept: staff leaving fell 57 percent in the 2022 UK pilot. It is a guess, and a bad one, if someone uses that sentence to justify an $18,000 cut.",
   },
   {
     name: "You still open one page",
     body: "More workers do not open it for you. If a line does not match the page, the line is wrong.",
-    example: "The team wrote “median time in a job is 4.1 years.” Maya opens the page. The 4.1 is for the whole country in 2022, not a shop of six. She writes back: that number does not cover this offer.",
+    example: "The team wrote “median time in a job is 4.1 years.” Maya opens the Bureau of Labor Statistics page. That 4.1 is January 2022. The January 2024 figure is 3.9 years, for wage and salary workers nationwide. She writes back: the number was old, and it still does not cover her offer.",
   },
 ];
 
@@ -95,9 +95,9 @@ function HeavyPage() {
         <article className="rounded-card border border-ink bg-card px-5 py-5">
           <p className="text-xs font-semibold uppercase tracking-widest text-mark">What you want back</p>
           <ul className="mt-3 flex flex-col gap-2 text-sm leading-relaxed text-ink">
-            <li>Stay. The pay page is about firms of 500 or more, not this shop of six. Finding. Bureau of Labor Statistics, 2024.</li>
-            <li>Try 30 days at $74,000. A study on hours and quitting would not open. Missing.</li>
-            <li>We split on whether six months of the $2,100 rent is enough for Alex. We do not choose. Maya decides by March 31.</li>
+            <li>Stay. The hours research kept full pay. It does not cover an $18,000 cut. Finding. UK four-day week pilot, Autonomy, 2023.</li>
+            <li>The median stay with an employer was 3.9 years in January 2024, for wage and salary workers in the whole country. Finding. Bureau of Labor Statistics. It is not about this shop of six, and it is not a reason to take $74,000.</li>
+            <li>Try 30 days only if the new hours keep the $92,000 pay in writing. We do not choose. Maya decides by March 31. Alex shares the $2,100 rent.</li>
           </ul>
         </article>
       </div>

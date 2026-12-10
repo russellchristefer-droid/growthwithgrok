@@ -60,8 +60,9 @@
   }
 
   :focus-visible {
-    outline: 2px solid var(--color-mark);
+    outline: 3px solid var(--color-mark);
     outline-offset: 3px;
+    box-shadow: 0 0 0 2px var(--color-paper);
   }
 }
 
