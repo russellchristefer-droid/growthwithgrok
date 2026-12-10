@@ -46,7 +46,7 @@ export const Route = createRootRoute({
         {
           name: "description",
           content:
-            "Growth with Grok teaches five lines for a hard question: the question, the stakes, where to look, the other side, and your next step.",
+            "Growth with Grok is a short guide to a much better answer: five plain lines you can check, for a job, a move, a treatment, the money, or whether to stay.",
         },
         { name: "theme-color", content: "#163038" },
         ...(xBanner ? [{ property: "x:game:image", content: xBanner }] : []),

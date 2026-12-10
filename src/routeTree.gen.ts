@@ -15,6 +15,7 @@ import { Route as ExampleRouteImport } from './routes/example'
 import { Route as HeavyRouteImport } from './routes/heavy'
 import { Route as LabRouteImport } from './routes/lab'
 import { Route as LearnRouteImport } from './routes/learn'
+import { Route as LegalRouteImport } from './routes/legal'
 import { Route as PlayRouteImport } from './routes/play'
 import { Route as CourseCourseIdRouteImport } from './routes/course.$courseId'
 import { Route as LessonCourseIdLessonIdRouteImport } from './routes/lesson.$courseId.$lessonId'
@@ -49,6 +50,11 @@ const LearnRoute = LearnRouteImport.update({
   path: '/learn',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LegalRoute = LegalRouteImport.update({
+  id: '/legal',
+  path: '/legal',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const PlayRoute = PlayRouteImport.update({
   id: '/play',
   path: '/play',
@@ -72,6 +78,7 @@ export interface FileRoutesByFullPath {
   '/heavy': typeof HeavyRoute
   '/lab': typeof LabRoute
   '/learn': typeof LearnRoute
+  '/legal': typeof LegalRoute
   '/play': typeof PlayRoute
   '/course/$courseId': typeof CourseCourseIdRoute
   '/lesson/$courseId/$lessonId': typeof LessonCourseIdLessonIdRoute
@@ -83,6 +90,7 @@ export interface FileRoutesByTo {
   '/heavy': typeof HeavyRoute
   '/lab': typeof LabRoute
   '/learn': typeof LearnRoute
+  '/legal': typeof LegalRoute
   '/play': typeof PlayRoute
   '/course/$courseId': typeof CourseCourseIdRoute
   '/lesson/$courseId/$lessonId': typeof LessonCourseIdLessonIdRoute
@@ -95,6 +103,7 @@ export interface FileRoutesById {
   '/heavy': typeof HeavyRoute
   '/lab': typeof LabRoute
   '/learn': typeof LearnRoute
+  '/legal': typeof LegalRoute
   '/play': typeof PlayRoute
   '/course/$courseId': typeof CourseCourseIdRoute
   '/lesson/$courseId/$lessonId': typeof LessonCourseIdLessonIdRoute
@@ -108,6 +117,7 @@ export interface FileRouteTypes {
     | '/heavy'
     | '/lab'
     | '/learn'
+    | '/legal'
     | '/play'
     | '/course/$courseId'
     | '/lesson/$courseId/$lessonId'
@@ -119,6 +129,7 @@ export interface FileRouteTypes {
     | '/heavy'
     | '/lab'
     | '/learn'
+    | '/legal'
     | '/play'
     | '/course/$courseId'
     | '/lesson/$courseId/$lessonId'
@@ -130,6 +141,7 @@ export interface FileRouteTypes {
     | '/heavy'
     | '/lab'
     | '/learn'
+    | '/legal'
     | '/play'
     | '/course/$courseId'
     | '/lesson/$courseId/$lessonId'
@@ -142,6 +154,7 @@ export interface RootRouteChildren {
   HeavyRoute: typeof HeavyRoute
   LabRoute: typeof LabRoute
   LearnRoute: typeof LearnRoute
+  LegalRoute: typeof LegalRoute
   PlayRoute: typeof PlayRoute
   CourseCourseIdRoute: typeof CourseCourseIdRoute
   LessonCourseIdLessonIdRoute: typeof LessonCourseIdLessonIdRoute
@@ -191,6 +204,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LearnRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/legal': {
+      id: '/legal'
+      path: '/legal'
+      fullPath: '/legal'
+      preLoaderRoute: typeof LegalRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/play': {
       id: '/play'
       path: '/play'
@@ -222,6 +242,7 @@ const rootRouteChildren: RootRouteChildren = {
   HeavyRoute: HeavyRoute,
   LabRoute: LabRoute,
   LearnRoute: LearnRoute,
+  LegalRoute: LegalRoute,
   PlayRoute: PlayRoute,
   CourseCourseIdRoute: CourseCourseIdRoute,
   LessonCourseIdLessonIdRoute: LessonCourseIdLessonIdRoute,

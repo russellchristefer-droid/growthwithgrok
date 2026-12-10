@@ -54,7 +54,17 @@ function Learn() {
       </section>
 
       <div className="flex flex-col gap-12">
-        <h2 className="font-display text-4xl font-semibold tracking-tight">Lessons</h2>
+        <div className="flex flex-col gap-2">
+          <p className="text-xs font-semibold uppercase tracking-widest text-mark">Not part of the required course</p>
+          <h2 className="font-display text-4xl font-semibold tracking-tight">Lessons</h2>
+          <p className="max-w-2xl text-sm leading-relaxed text-muted">
+            These lessons are extra. They are not part of the required course at{" "}
+            <a href="https://learn.grok.com/" className="underline" target="_blank" rel="noopener noreferrer">
+              learn.grok.com
+            </a>
+            . Start at 01. Each lesson shows the same five lines in plainer pieces, so you can practice the premium answer before you send it.
+          </p>
+        </div>
         {tracks.map((track) => (
           <section key={track.id} aria-labelledby={`track-${track.id}`}>
             <div className="mb-4 flex flex-col gap-1 border-b border-line pb-3 sm:flex-row sm:items-end sm:justify-between">
@@ -89,9 +99,9 @@ function Learn() {
                             <Link
                               to="/lesson/$courseId/$lessonId"
                               params={{ courseId: course.id, lessonId: lesson.id }}
-                              className="flex min-h-11 items-center gap-4 border-t border-line py-2 hover:bg-card/80"
+                              className="group flex min-h-11 items-center gap-4 border-t border-line px-2 py-2 transition hover:border-mark hover:bg-mark-soft"
                             >
-                              <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full border border-line font-display text-sm text-mark">
+                              <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full border border-line font-display text-sm text-mark transition group-hover:border-mark group-hover:bg-mark group-hover:text-mark-ink">
                                 {index + 1}
                               </span>
                               <span className="min-w-0 flex-1 font-medium">{lesson.title}</span>

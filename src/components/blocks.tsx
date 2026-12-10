@@ -179,7 +179,7 @@ function CheckCard({
           const selected = choice === index;
           const show = choice !== null;
           const isRight = index === block.answer;
-          let face = "border-line bg-paper hover:border-ink";
+          let face = "border-line bg-paper transition hover:border-mark hover:bg-mark-soft";
           if (show && isRight) face = "border-ink bg-ink text-mark-ink";
           else if (show && selected) face = "border-line bg-paper text-muted";
           return (

@@ -222,7 +222,7 @@ function BuilderPick() {
                 aria-selected={index === step}
                 disabled={!open}
                 onClick={() => open && setStep(index)}
-                className={`min-h-11 rounded-full border px-3 text-sm font-medium disabled:opacity-40 ${index === step ? "border-ink bg-ink text-mark-ink" : "border-line bg-paper text-ink"}`}
+                className={`min-h-11 rounded-full border px-3 text-sm font-medium transition disabled:opacity-40 ${index === step ? "border-ink bg-ink text-mark-ink" : "border-line bg-paper text-ink hover:border-mark hover:bg-mark-soft"}`}
               >
                 {index + 1}. {item.label}
               </button>

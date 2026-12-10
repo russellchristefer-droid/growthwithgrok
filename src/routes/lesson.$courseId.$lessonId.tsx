@@ -34,7 +34,7 @@ function LessonPage() {
       <header className="flex items-start justify-between gap-4">
         <div>
           <Link to="/learn" className="inline-flex min-h-11 items-center text-sm text-muted">
-            Learn
+            Catalog
           </Link>
           <p className="text-xs font-semibold uppercase tracking-widest text-mark">
             Lesson {index + 1} of {course.lessons.length}

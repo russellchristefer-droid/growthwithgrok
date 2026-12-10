@@ -23,13 +23,29 @@ function Home() {
     <div className="flex flex-col gap-16">
       <section className="grid items-center gap-10 lg:grid-cols-[1.15fr_0.85fr]">
         <div className="flex flex-col gap-3">
-          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-mark">How to ask a hard question</p>
           <h1 className="max-w-4xl font-display text-5xl font-semibold leading-[0.95] tracking-tight sm:text-6xl">
             Growth with Grok
           </h1>
-          <p className="max-w-xl font-display text-2xl italic leading-snug text-ink">Ask so you can check the answer.</p>
+          <p className="max-w-xl font-display text-2xl italic leading-snug text-ink">How to get a much better answer.</p>
           <p className="max-w-xl text-base leading-relaxed text-muted">
-            Use it on a job, a move, a treatment, the money, or whether to stay. Read down the page. A better answer is not fancier words. It is a question someone could prove wrong, a case you are allowed to lose, and one source you open yourself. For a team on one hard question, use <Link to="/heavy" className="underline">Heavy</Link>. For work that keeps going in your tools, use <Link to="/heavy" hash="bots" className="underline">Bots</Link>.
+            Growth with Grok is a short guide for a hard question: a job, a move, a treatment, the money, or whether to stay. A much better answer is not a smoother voice. It is an answer you can check. It names the choice, what you could lose, where the facts came from, the strongest case against you, and one step you can undo.
+          </p>
+          <p className="max-w-xl text-base leading-relaxed text-muted">
+            You get that answer by sending five plain lines. This guide is extra. It is from XDruid-I LLC, and it is separate from the lessons at{" "}
+            <a href="https://learn.grok.com/" className="underline" target="_blank" rel="noopener noreferrer">
+              learn.grok.com
+            </a>
+            .
+          </p>
+          <ol className="mt-2 flex max-w-xl flex-col gap-2 text-base leading-relaxed text-ink">
+            <li>Say the choice so the answer is allowed to be no.</li>
+            <li>Say what you could lose, who else it affects, and the date.</li>
+            <li>Tell it where to look. A study first, then the official page, a review, the news, then posts. A guess must be labeled a guess.</li>
+            <li>Ask for the strongest case against you.</li>
+            <li>Ask for one step you can undo, and the fact that would change your mind.</li>
+          </ol>
+          <p className="max-w-xl text-base leading-relaxed text-muted">
+            Send the five lines below. Then open one page yourself. If a line does not match the page, the line is wrong. For a team on one hard question, use <Link to="/heavy" className="underline">Heavy</Link>.
           </p>
         </div>
         <GrowthPlate />
@@ -37,20 +53,20 @@ function Home() {
 
       <section className="flex flex-col gap-5" aria-labelledby="height">
         <h2 id="height" className="font-display text-4xl font-semibold tracking-tight">
-          The three levels
+          How good the answer can get
         </h2>
         <p className="max-w-2xl text-base leading-relaxed text-muted">
-          First, a question someone could prove wrong. Then add what you could lose. Then do the part no reply can do for you: open one source. Saying “be PhD-level” only changes the tone.
+          There are three heights. First, a question someone could prove wrong. Next, you include what you could lose, so the reply is allowed to tell you to stay. Last, you open one source yourself. A premium answer is that check, not a fancier voice.
         </p>
         <Heights open />
       </section>
 
       <section className="flex flex-col gap-5" aria-labelledby="lines">
         <h2 id="lines" className="font-display text-4xl font-semibold tracking-tight">
-          Five sentences to send
+          The five lines to send
         </h2>
         <p className="max-w-2xl text-base leading-relaxed text-muted">
-          Use one real choice. Send these five sentences in order. Leave one out and the reply can sound smart and still be wrong.
+          Use one real choice, such as a job, a move, or a bill. Send these five lines in order. Leave one out and the reply can sound smart and still be wrong.
         </p>
         <LineSteps open />
       </section>
@@ -78,21 +94,21 @@ function Home() {
           <Link
             to="/lesson/$courseId/$lessonId"
             params={{ courseId: "inquiry", lessonId: "heights" }}
-            className="inline-flex min-h-11 items-center gap-2 text-sm font-medium text-mark"
+            className="inline-flex min-h-11 items-center gap-2 text-sm font-medium text-mark underline-offset-4 hover:underline"
           >
             Read the lesson
             <ArrowRight className="h-4 w-4" aria-hidden />
           </Link>
           <Link
             to="/example"
-            className="inline-flex min-h-11 items-center gap-2 text-sm font-medium text-ink"
+            className="inline-flex min-h-11 items-center gap-2 rounded-full border border-transparent px-3 text-sm font-medium text-ink transition hover:border-mark hover:bg-mark-soft"
           >
             Watch the example
             <ArrowRight className="h-4 w-4" aria-hidden />
           </Link>
           <Link
             to="/play"
-            className="inline-flex min-h-11 items-center gap-2 text-sm font-medium text-ink"
+            className="inline-flex min-h-11 items-center gap-2 rounded-full border border-transparent px-3 text-sm font-medium text-ink transition hover:border-mark hover:bg-mark-soft"
           >
             Practice in a chat
             <ArrowRight className="h-4 w-4" aria-hidden />
