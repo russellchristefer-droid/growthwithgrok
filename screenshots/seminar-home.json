@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Brief — How to talk to Grok",
+      "hasCanvas": false,
+      "bodyTextLen": 2201,
+      "bodyTextHash": "488a7c283e68b7b7c959331338778309b604a16fd3c1d70bebd21f5fb894575e",
+      "bodyTextPrefix": "Brief Catalog Seminar Lab 0/18 FIELD COURSE Pros, cons, and a mi",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/seminar-home.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Brief — How to talk to Grok",
+      "hasCanvas": false,
+      "bodyTextLen": 2201,
+      "bodyTextHash": "488a7c283e68b7b7c959331338778309b604a16fd3c1d70bebd21f5fb894575e",
+      "bodyTextPrefix": "Brief Catalog Seminar Lab 0/18 FIELD COURSE Pros, cons, and a mi",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/seminar-home-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/seminar-home.json"
+}

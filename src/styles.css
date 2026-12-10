@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fraunces", ui-serif, Georgia, serif;
+
+  --color-paper: #e4eef0;
+  --color-card: #f6fbfb;
+  --color-ink: #163038;
+  --color-muted: #3d5963;
+  --color-line: #c9d8dc;
+  --color-mark: #0c5c62;
+  --color-mark-ink: #f3fbfb;
+  --color-mark-soft: #dceced;
+
+  --radius-card: 1rem;
+}
+
+@layer base {
+  html {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-text-size-adjust: 100%;
+    overflow-x: clip;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    line-height: 1.55;
+    min-height: 100%;
+    text-rendering: optimizeLegibility;
+    background:
+      radial-gradient(ellipse 55% 42% at 100% -8%, #d7ecec 0%, transparent 62%),
+      radial-gradient(ellipse 40% 36% at -10% 110%, #d5e7ea 0%, transparent 60%),
+      var(--color-paper);
+    overflow-x: clip;
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  ::selection {
+    background: var(--color-mark);
+    color: var(--color-mark-ink);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-mark);
+    outline-offset: 3px;
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.rise {
+  animation: rise 200ms ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

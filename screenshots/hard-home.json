@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Growth — Hard questions",
+      "hasCanvas": false,
+      "bodyTextLen": 6319,
+      "bodyTextHash": "cd68d8a41a6ec75015ee0796dfbf31d55a1e3cf3b82145da25c1eed4e03fc303",
+      "bodyTextPrefix": "Growth Learn Practice Lab New 0 ABOVE A PHD ANSWER A study can b",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/hard-home.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Growth — Hard questions",
+      "hasCanvas": false,
+      "bodyTextLen": 6319,
+      "bodyTextHash": "cd68d8a41a6ec75015ee0796dfbf31d55a1e3cf3b82145da25c1eed4e03fc303",
+      "bodyTextPrefix": "Growth Learn Practice Lab New 0 ABOVE A PHD ANSWER A study can b",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/hard-home-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/hard-home.json"
+}

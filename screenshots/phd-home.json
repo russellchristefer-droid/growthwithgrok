@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Growth — How to get a PhD-level answer",
+      "hasCanvas": false,
+      "bodyTextLen": 5840,
+      "bodyTextHash": "04c22d9cd75c1c5e5597f848e30fde5d8cd29ab73f720128f013a2849ca73898",
+      "bodyTextPrefix": "Growth Learn Practice Lab New 0 HOW TO GET A PHD-LEVEL ANSWER A ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/phd-home.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Growth — How to get a PhD-level answer",
+      "hasCanvas": false,
+      "bodyTextLen": 5840,
+      "bodyTextHash": "04c22d9cd75c1c5e5597f848e30fde5d8cd29ab73f720128f013a2849ca73898",
+      "bodyTextPrefix": "Growth Learn Practice Lab New 0 HOW TO GET A PHD-LEVEL ANSWER A ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/phd-home-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/phd-home.json"
+}

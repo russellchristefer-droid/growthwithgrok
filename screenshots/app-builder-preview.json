@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Brief — How to talk to Grok",
+      "hasCanvas": false,
+      "bodyTextLen": 1399,
+      "bodyTextHash": "161082eee01252b8a2c4285143d22162311b50a03048f690c432a3a1e77d9803",
+      "bodyTextPrefix": "Brief Catalog Lab — FIELD COURSE Learn how to talk to Grok. Five",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Brief — How to talk to Grok",
+      "hasCanvas": false,
+      "bodyTextLen": 1414,
+      "bodyTextHash": "8e36c2bc8f1ff1fe7633a6173785c28ae2b48a09574c4def5a3fe8798673cda8",
+      "bodyTextPrefix": "Brief Catalog Lab 0/15 checks FIELD COURSE Learn how to talk to ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

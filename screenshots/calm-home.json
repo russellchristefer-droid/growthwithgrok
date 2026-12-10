@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Brief — How to talk to Grok",
+      "hasCanvas": false,
+      "bodyTextLen": 2429,
+      "bodyTextHash": "6082a21e2371b387f76b0860d25a41da4d3e0b237f9a69c30ca8273b36071174",
+      "bodyTextPrefix": "Brief Catalog Research Lab 0/21 FIELD COURSE Brief Grok like a r",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/calm-home.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Brief — How to talk to Grok",
+      "hasCanvas": false,
+      "bodyTextLen": 2429,
+      "bodyTextHash": "6082a21e2371b387f76b0860d25a41da4d3e0b237f9a69c30ca8273b36071174",
+      "bodyTextPrefix": "Brief Catalog Research Lab 0/21 FIELD COURSE Brief Grok like a r",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/calm-home-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/calm-home.json"
+}

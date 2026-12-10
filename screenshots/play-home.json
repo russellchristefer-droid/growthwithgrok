@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Brief — How to talk to Grok",
+      "hasCanvas": false,
+      "bodyTextLen": 1847,
+      "bodyTextHash": "1a634c7d9ef11f7321a7d3b7e2a695fe800248c99ec01956c3d6086a840d0c14",
+      "bodyTextPrefix": "Brief Catalog Play Research Lab 0/21 FIELD COURSE Make Grok show",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/play-home.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Brief — How to talk to Grok",
+      "hasCanvas": false,
+      "bodyTextLen": 1847,
+      "bodyTextHash": "1a634c7d9ef11f7321a7d3b7e2a695fe800248c99ec01956c3d6086a840d0c14",
+      "bodyTextPrefix": "Brief Catalog Play Research Lab 0/21 FIELD COURSE Make Grok show",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/play-home-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/play-home.json"
+}

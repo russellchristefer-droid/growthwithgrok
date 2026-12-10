@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Growth with Grok",
+      "hasCanvas": false,
+      "bodyTextLen": 6787,
+      "bodyTextHash": "6fae23a3d075952588ec06fe2c109711ca1af5865450e2e10ba886a569a8b868",
+      "bodyTextPrefix": "Growth with Grok Learn Practice Lab Seed 0 MOTHER NATURE’S WAY O",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/middle-home.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Growth with Grok",
+      "hasCanvas": false,
+      "bodyTextLen": 6787,
+      "bodyTextHash": "6fae23a3d075952588ec06fe2c109711ca1af5865450e2e10ba886a569a8b868",
+      "bodyTextPrefix": "Growth with Grok Learn Practice Lab Seed 0 MOTHER NATURE’S WAY O",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/middle-home-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/middle-home.json"
+}

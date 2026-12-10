@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Growth with Grok",
+      "hasCanvas": false,
+      "bodyTextLen": 6396,
+      "bodyTextHash": "b43b8391862d864766abce7624ad458e44a2d8027d8923dbe4fc4f9d09472804",
+      "bodyTextPrefix": "Growth with Grok Learn Practice Lab Seed 0 MOTHER NATURE’S WAY O",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/nature-home.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Growth with Grok",
+      "hasCanvas": false,
+      "bodyTextLen": 6396,
+      "bodyTextHash": "b43b8391862d864766abce7624ad458e44a2d8027d8923dbe4fc4f9d09472804",
+      "bodyTextPrefix": "Growth with Grok Learn Practice Lab Seed 0 MOTHER NATURE’S WAY O",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/nature-home-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/nature-home.json"
+}

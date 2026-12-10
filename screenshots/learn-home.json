@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Brief — How to talk to Grok",
+      "hasCanvas": false,
+      "bodyTextLen": 3064,
+      "bodyTextHash": "908eea7e23ad32efb28d789805292ca09718617b78bf9deee16bd938279b7d43",
+      "bodyTextPrefix": "Brief Learn Practice Lab 0/21 START HERE Two asks. Learn both. A",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/learn-home.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Brief — How to talk to Grok",
+      "hasCanvas": false,
+      "bodyTextLen": 3064,
+      "bodyTextHash": "908eea7e23ad32efb28d789805292ca09718617b78bf9deee16bd938279b7d43",
+      "bodyTextPrefix": "Brief Learn Practice Lab 0/21 START HERE Two asks. Learn both. A",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/learn-home-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/learn-home.json"
+}

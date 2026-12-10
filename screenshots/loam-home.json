@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Loam — Grow the question",
+      "hasCanvas": false,
+      "bodyTextLen": 6314,
+      "bodyTextHash": "11e65370dfbcac8e3e94856600ce4b2357625800cb16bcc4e18d69b7ec447672",
+      "bodyTextPrefix": "Loam Learn Practice Lab Seed 0 LOAM Grow the question. The way g",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/loam-home.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Loam — Grow the question",
+      "hasCanvas": false,
+      "bodyTextLen": 6314,
+      "bodyTextHash": "11e65370dfbcac8e3e94856600ce4b2357625800cb16bcc4e18d69b7ec447672",
+      "bodyTextPrefix": "Loam Learn Practice Lab Seed 0 LOAM Grow the question. The way g",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/loam-home-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/loam-home.json"
+}

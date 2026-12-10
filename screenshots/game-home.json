@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Brief — How to talk to Grok",
+      "hasCanvas": false,
+      "bodyTextLen": 3352,
+      "bodyTextHash": "23bd1c7d69b31ebfe88da22f1caed8107a32058a0239cf719e45e74f05a499d6",
+      "bodyTextPrefix": "Brief Learn Practice Lab New 0 START HERE How to get a PhD-level",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/game-home.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Brief — How to talk to Grok",
+      "hasCanvas": false,
+      "bodyTextLen": 3352,
+      "bodyTextHash": "23bd1c7d69b31ebfe88da22f1caed8107a32058a0239cf719e45e74f05a499d6",
+      "bodyTextPrefix": "Brief Learn Practice Lab New 0 START HERE How to get a PhD-level",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/game-home-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/game-home.json"
+}

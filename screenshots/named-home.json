@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Growth with Grok — PhD-level answers",
+      "hasCanvas": false,
+      "bodyTextLen": 3785,
+      "bodyTextHash": "fd1fdadb75001b8775be024be13ff19f322f112b367da90aef279da4abd0ce1c",
+      "bodyTextPrefix": "Growth with Grok Learn Practice Lab New 0 GROWTH WITH GROK Get a",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/named-home.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Growth with Grok — PhD-level answers",
+      "hasCanvas": false,
+      "bodyTextLen": 3785,
+      "bodyTextHash": "fd1fdadb75001b8775be024be13ff19f322f112b367da90aef279da4abd0ce1c",
+      "bodyTextPrefix": "Growth with Grok Learn Practice Lab New 0 GROWTH WITH GROK Get a",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/named-home-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/named-home.json"
+}
