@@ -99,9 +99,9 @@ function Learn() {
                             <Link
                               to="/lesson/$courseId/$lessonId"
                               params={{ courseId: course.id, lessonId: lesson.id }}
-                              className="group flex min-h-11 items-center gap-4 border-t border-line px-2 py-2 transition hover:border-mark hover:bg-mark-soft"
+                              className="flex min-h-11 items-center gap-4 border-t border-line py-2"
                             >
-                              <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full border border-line font-display text-sm text-mark transition group-hover:border-mark group-hover:bg-mark group-hover:text-mark-ink">
+                              <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full border border-line font-display text-sm text-mark">
                                 {index + 1}
                               </span>
                               <span className="min-w-0 flex-1 font-medium">{lesson.title}</span>

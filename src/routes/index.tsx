@@ -101,14 +101,14 @@ function Home() {
           </Link>
           <Link
             to="/example"
-            className="inline-flex min-h-11 items-center gap-2 rounded-full border border-transparent px-3 text-sm font-medium text-ink transition hover:border-mark hover:bg-mark-soft"
+            className="inline-flex min-h-11 items-center gap-2 text-sm font-medium text-ink"
           >
             Watch the example
             <ArrowRight className="h-4 w-4" aria-hidden />
           </Link>
           <Link
             to="/play"
-            className="inline-flex min-h-11 items-center gap-2 rounded-full border border-transparent px-3 text-sm font-medium text-ink transition hover:border-mark hover:bg-mark-soft"
+            className="inline-flex min-h-11 items-center gap-2 text-sm font-medium text-ink"
           >
             Practice in a chat
             <ArrowRight className="h-4 w-4" aria-hidden />

@@ -94,7 +94,7 @@ function LinesPick() {
               role="tab"
               aria-selected={on}
               onClick={() => setIndex(i)}
-              className={`min-h-11 rounded-full border px-4 text-sm font-medium transition ${on ? "border-ink bg-ink text-mark-ink" : "border-line bg-card text-ink hover:border-mark hover:bg-mark-soft"}`}
+              className={`min-h-11 rounded-full border px-4 text-sm font-medium ${on ? "border-ink bg-ink text-mark-ink" : "border-line bg-card text-ink"}`}
             >
               {item.n} {item.field}
             </button>

@@ -16,7 +16,6 @@ import {
   renderInstallPageHtml,
   renderWebManifest,
   snapshotOgIdentity,
-  BUILD_ID,
 } from "./grok-pwa-shared.mjs";
 
 export const GROK_OG_IDENTITY_ID = "virtual:grok-og-identity";
@@ -45,29 +44,11 @@ function sendHtml(res, html) {
 
 function serveGrokPwa(middlewares) {
   middlewares.use((req, res, next) => {
-    const pathOnly = (req.url ?? "").split("?", 1)[0] ?? "";
-    const method = (req.method ?? "GET").toUpperCase();
-    if ((method === "GET" || method === "HEAD") && isDocumentPath(pathOnly)) {
-      res.setHeader("cache-control", "no-store");
-    }
-    next();
-  });
-  middlewares.use((req, res, next) => {
     const rawUrl = req.url ?? "";
     const pathOnly = rawUrl.split("?", 1)[0] ?? "";
     const method = (req.method ?? "GET").toUpperCase();
     if (method !== "GET") {
       next();
-      return;
-    }
-
-    if (pathOnly === "/__grok/build-id") {
-      const body = Buffer.from(BUILD_ID, "utf8");
-      res.statusCode = 200;
-      res.setHeader("content-type", "text/plain; charset=utf-8");
-      res.setHeader("cache-control", "no-store");
-      res.setHeader("content-length", String(body.byteLength));
-      res.end(body);
       return;
     }
 
@@ -134,10 +115,7 @@ function wrapHtmlResponses(middlewares, cwd) {
       mode = isHtml && !encoded ? "inject" : "passthrough";
       // Streaming SSR flushes headers before the first body chunk, so the
       // header may no longer be removable — chunked responses don't carry one.
-      if (mode === "inject" && !res.headersSent) {
-        res.removeHeader("content-length");
-        res.setHeader("cache-control", "no-store");
-      }
+      if (mode === "inject" && !res.headersSent) res.removeHeader("content-length");
       return mode;
     };
 

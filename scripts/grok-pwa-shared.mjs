@@ -10,12 +10,6 @@ export const DEFAULT_APP_NAME = "Grok App";
 export const OG_SERVICE_URL_DEFAULT = "https://og.grok.me";
 export const OG_SITE_REL_PATH = "src/lib/og/site.json";
 
-/** Same id for every machine on one deploy. Changes when the server starts fresh. */
-export const BUILD_ID =
-  process.env.VERCEL_DEPLOYMENT_ID ||
-  process.env.VERCEL_GIT_COMMIT_SHA ||
-  `local-${process.pid}`;
-
 const SHARE_META_KEYS = new Set([
   "og:title",
   "og:description",
@@ -478,9 +472,6 @@ export function injectGrokPwaHead(html, ctx = {}) {
     !next.includes("property='grok:app_id'")
   ) {
     missing.push(`<meta property="grok:app_id" content="${escapeHtml(projectId)}">`);
-  }
-  if (!next.includes('name="build-id"')) {
-    missing.push(`<meta name="build-id" content="${escapeHtml(BUILD_ID)}">`);
   }
   const creatorTags = grokXCreatorHeadTags(creator, creatorId);
   if (creatorTags.length > 0) {

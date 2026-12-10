@@ -15,7 +15,7 @@ export function AppShell({ children }: { children: ReactNode }) {
       <Field />
       <header className="sticky top-0 z-20 border-b border-line bg-card/95 pt-[env(safe-area-inset-top)] text-ink backdrop-blur">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-4 gap-y-1 px-3 py-2 sm:px-6">
-          <Link to="/" className="flex min-h-11 min-w-0 items-center gap-2.5 rounded-xl px-1 transition hover:bg-mark-soft">
+          <Link to="/" className="flex min-h-11 min-w-0 items-center gap-2.5">
             <Sprig />
             <span className="flex min-w-0 flex-col leading-none">
               <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-mark">Separate guide</span>
@@ -63,7 +63,7 @@ function NavItem({ to, children }: { to: "/heavy" | "/learn" | "/example" | "/pl
   return (
     <Link
       to={to}
-      className="inline-flex min-h-11 items-center rounded-lg border-b-2 border-transparent px-2 text-sm font-medium text-muted transition hover:bg-mark-soft hover:text-ink sm:px-3"
+      className="inline-flex min-h-11 items-center border-b-2 border-transparent px-2 text-sm font-medium text-muted sm:px-3"
       activeOptions={{ exact: true }}
       activeProps={{ className: "inline-flex min-h-11 items-center border-b-2 border-mark px-2 text-sm font-medium text-ink sm:px-3" }}
     >
