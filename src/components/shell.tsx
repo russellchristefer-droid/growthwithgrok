@@ -53,7 +53,7 @@ export function AppShell({ children }: { children: ReactNode }) {
           <div>
             <p className="font-display text-xl font-semibold tracking-tight">Growth with Grok</p>
             <p className="mt-1 text-sm text-ink">Five lines. Then open the page.</p>
-            <p className="mt-1 text-sm text-muted">Published by XDruid-I ALPHA LLC</p>
+            <p className="mt-1 text-sm text-muted">Published by XDruid-I ALPHA LLC. Holder: Christefer Lee Russell-Barnett.</p>
           </div>
           <nav className="flex flex-wrap gap-x-4 gap-y-1 text-sm" aria-label="Footer">
             <Link to="/heavy" className="text-muted">
