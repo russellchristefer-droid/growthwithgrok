@@ -21,6 +21,20 @@ export function AppShell({ children }: { children: ReactNode }) {
           </Link>
           <nav className="ml-auto flex items-center">
             <Link
+              to="/heavy"
+              className="inline-flex min-h-11 items-center border-b-2 border-transparent px-2 text-sm font-medium text-mark-soft sm:px-3"
+              activeOptions={{ exact: true }}
+              activeProps={{ className: "inline-flex min-h-11 items-center border-b-2 border-mark-soft px-2 text-sm font-medium text-mark-ink sm:px-3" }}
+            >
+              Heavy
+            </Link>
+            <a
+              href="/heavy#bots"
+              className="inline-flex min-h-11 items-center border-b-2 border-transparent px-2 text-sm font-medium text-mark-soft sm:px-3"
+            >
+              Bots
+            </a>
+            <Link
               to="/learn"
               className="inline-flex min-h-11 items-center border-b-2 border-transparent px-2 text-sm font-medium text-mark-soft sm:px-3"
               activeOptions={{ exact: true }}

@@ -10,7 +10,9 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as BotsRouteImport } from './routes/bots'
 import { Route as ExampleRouteImport } from './routes/example'
+import { Route as HeavyRouteImport } from './routes/heavy'
 import { Route as LabRouteImport } from './routes/lab'
 import { Route as LearnRouteImport } from './routes/learn'
 import { Route as PlayRouteImport } from './routes/play'
@@ -22,9 +24,19 @@ const IndexRoute = IndexRouteImport.update({
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BotsRoute = BotsRouteImport.update({
+  id: '/bots',
+  path: '/bots',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ExampleRoute = ExampleRouteImport.update({
   id: '/example',
   path: '/example',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HeavyRoute = HeavyRouteImport.update({
+  id: '/heavy',
+  path: '/heavy',
   getParentRoute: () => rootRouteImport,
 } as any)
 const LabRoute = LabRouteImport.update({
@@ -55,7 +67,9 @@ const LessonCourseIdLessonIdRoute = LessonCourseIdLessonIdRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/bots': typeof BotsRoute
   '/example': typeof ExampleRoute
+  '/heavy': typeof HeavyRoute
   '/lab': typeof LabRoute
   '/learn': typeof LearnRoute
   '/play': typeof PlayRoute
@@ -64,7 +78,9 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/bots': typeof BotsRoute
   '/example': typeof ExampleRoute
+  '/heavy': typeof HeavyRoute
   '/lab': typeof LabRoute
   '/learn': typeof LearnRoute
   '/play': typeof PlayRoute
@@ -74,7 +90,9 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/bots': typeof BotsRoute
   '/example': typeof ExampleRoute
+  '/heavy': typeof HeavyRoute
   '/lab': typeof LabRoute
   '/learn': typeof LearnRoute
   '/play': typeof PlayRoute
@@ -85,7 +103,9 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/bots'
     | '/example'
+    | '/heavy'
     | '/lab'
     | '/learn'
     | '/play'
@@ -94,7 +114,9 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/bots'
     | '/example'
+    | '/heavy'
     | '/lab'
     | '/learn'
     | '/play'
@@ -103,7 +125,9 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/'
+    | '/bots'
     | '/example'
+    | '/heavy'
     | '/lab'
     | '/learn'
     | '/play'
@@ -113,7 +137,9 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  BotsRoute: typeof BotsRoute
   ExampleRoute: typeof ExampleRoute
+  HeavyRoute: typeof HeavyRoute
   LabRoute: typeof LabRoute
   LearnRoute: typeof LearnRoute
   PlayRoute: typeof PlayRoute
@@ -130,11 +156,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/bots': {
+      id: '/bots'
+      path: '/bots'
+      fullPath: '/bots'
+      preLoaderRoute: typeof BotsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/example': {
       id: '/example'
       path: '/example'
       fullPath: '/example'
       preLoaderRoute: typeof ExampleRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/heavy': {
+      id: '/heavy'
+      path: '/heavy'
+      fullPath: '/heavy'
+      preLoaderRoute: typeof HeavyRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/lab': {
@@ -177,7 +217,9 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  BotsRoute: BotsRoute,
   ExampleRoute: ExampleRoute,
+  HeavyRoute: HeavyRoute,
   LabRoute: LabRoute,
   LearnRoute: LearnRoute,
   PlayRoute: PlayRoute,

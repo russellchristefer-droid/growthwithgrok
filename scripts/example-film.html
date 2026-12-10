@@ -23,19 +23,24 @@
       .full { margin-top: 18px; font-size: 20px; line-height: 1.45; white-space: pre-wrap; max-width: 800px; }
       .bar { position: absolute; left: 64px; right: 64px; bottom: 28px; height: 3px; background: #c9d8dc; }
       .bar > span { display: block; height: 100%; background: #0c5c62; width: 0; }
-      .fade { animation: in 500ms ease both; }
-      @keyframes in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+      .rail div.item.done { color: #0c5c62; }
+      .rail div.item.done .n { color: #0c5c62; }
+      .card.weak { background: transparent; border-style: dashed; border-color: #8aa0a6; }
+      .card.weak p { color: #3d5963; font-size: 24px; }
+      .full b { font-weight: 600; color: #0c5c62; }
+      .fade > * { animation: in 560ms ease both; }
+      .fade > *:nth-child(2) { animation-delay: 220ms; }
+      .fade > *:nth-child(3) { animation-delay: 520ms; }
+      @keyframes in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
     </style>
   </head>
   <body>
     <div class="stage">
       <aside class="rail">
         <p class="brand">How to ask</p>
-        <div class="item" data-step="0"><span class="n">01</span>Question</div>
-        <div class="item" data-step="1"><span class="n">02</span>Stakes</div>
-        <div class="item" data-step="2"><span class="n">03</span>Look it up</div>
-        <div class="item" data-step="3"><span class="n">04</span>Other side</div>
-        <div class="item" data-step="4"><span class="n">05</span>Next step</div>
+        <div class="item" data-step="0"><span class="n">01</span>PhD</div>
+        <div class="item" data-step="1"><span class="n">02</span>Doctorate</div>
+        <div class="item" data-step="2"><span class="n">03</span>Above</div>
       </aside>
       <main class="panel" id="panel"></main>
     </div>
@@ -44,76 +49,116 @@
       const beats = [
         {
           step: -1,
-          title: "One job choice, asked in full.",
-          rule: "Leave a stable job for a smaller one with better hours, if rent is covered for six months. Five lines. Then you open one source.",
+          dur: 8.5,
+          title: "One job. Three heights.",
+          rule: "You will leave with one message you can paste. Each height keeps the lines from the one before it. The choice never changes.",
+        },
+        {
+          step: -1,
+          dur: 8.5,
+          title: "This one cannot be marked wrong.",
+          rule: "If the honest answer cannot be no, you did not ask a question. You asked for a tone.",
+          tag: "Do not send this",
+          weak: true,
+          example: "Use PhD-level knowledge and tell me what to do with my career.",
         },
         {
           step: 0,
-          title: "Name the choice.",
-          rule: "The answer is allowed to be no.",
-          tag: "The line you send",
-          example: "Should I leave my stable job for a smaller one with better hours, if rent is covered for six months?",
+          dur: 8.5,
+          title: "PhD. A question someone could prove wrong.",
+          rule: "Name the pay, the hours, and how long the rent is covered. The reply is allowed to say no.",
+          tag: "Send this",
+          example: "Should I leave a stable job for a smaller one that pays less but fits my hours, if rent is covered for six months?",
+        },
+        {
+          step: 0,
+          dur: 8.5,
+          title: "PhD. Look it up before it writes.",
+          rule: "Study, then the official page, a review, the news, then posts. A finding and a guess do not share a sentence.",
+          tag: "Add this",
+          example: "Look up job changes, pay, and hours for 15 years. If you cannot open the page, write missing. Mark each line finding or guess.",
         },
         {
           step: 1,
-          title: "Say what you could lose.",
-          rule: "Who else it affects, and the day you decide.",
-          tag: "The line you send",
+          dur: 8.5,
+          title: "Doctorate. A case you are allowed to lose.",
+          rule: "Not a longer essay. Add what is hard to undo, who else it affects, and the day you decide. The reply may say stay.",
+          tag: "Add this",
           example: "The pay cut is hard to undo. My partner shares the rent. I have to decide by March 31.",
         },
         {
+          step: 1,
+          dur: 8.5,
+          title: "Doctorate. Make it argue the other side.",
+          rule: "If the reply cannot lose, it was not a defense. Ask which fact would change the verdict.",
+          tag: "Add this",
+          example: "What is the strongest case for staying, and does a source I can open support it? What fact would make me stay?",
+        },
+        {
           step: 2,
-          title: "Ask it to look before it writes.",
-          rule: "Study, then the official page, a review, the news, then posts.",
-          tag: "The line you send",
-          example: "Look up job changes, pay, and hours for 15 years. If you cannot open the page, write missing.",
+          dur: 8.5,
+          title: "Above a doctorate. You do this part.",
+          rule: "Open one source. If the line does not match the page, the line is wrong. Then one move you can undo.",
+          tag: "Add this",
+          example: "Try the new hours for 30 days. Do not quit yet. I will open one source, then say what the plan got wrong.",
         },
         {
-          step: 3,
-          title: "Ask for the opposite case.",
-          rule: "A reply that only agrees with you is a mirror.",
-          tag: "The line you send",
-          example: "What is the strongest case for staying, and does a source I can open support it?",
+          step: 2,
+          dur: 17,
+          title: "The message. Every height, kept.",
+          rule: "Read it once. The labels are the height each line comes from.",
+          full: "PhD — Should I leave a stable job for a smaller one that pays less but fits my hours, if rent is covered for six months?\nPhD — Job changes, pay, and hours, 15 years. Study, official page, review, news, posts. Missing if closed. Finding or guess.\nDoctorate — The pay cut. My partner shares the rent. I decide by March 31.\nDoctorate — The strongest case for staying, and the fact that would make me stay.\nAbove — 30 days at the new hours. I will not quit yet. I open one source before I trust a number.",
         },
         {
-          step: 4,
-          title: "One move you can take back.",
-          rule: "You check one source. It does not choose for you.",
-          tag: "The line you send",
-          example: "Try the new hours for 30 days. Do not quit yet. I will check the rent on day 30.",
-        },
-        {
-          step: 4,
-          title: "Send all five.",
-          rule: "This is the message. Paste it, then open one source before you trust a number.",
-          full: "Question: Should I leave my stable job for a smaller one with better hours, if rent is covered for six months?\nStakes: The pay cut is hard to undo. My partner shares the rent. I decide by March 31.\nKnown: Look up job changes, pay, and hours for 15 years. If you cannot open it, write missing.\nAgainst: The strongest case for staying, and whether a source I can open supports it.\nMiddle: Try the new hours for 30 days. Do not quit yet. Check the rent on day 30.",
+          step: 2,
+          dur: 8.5,
+          title: "Now you.",
+          rule: "Pause. Keep every line. Change only the choice. Then open one source yourself.",
+          tag: "Your first line",
+          example: "Question: [the choice]. The answer is allowed to be no.",
         },
       ];
-      const hold = 7500;
       const panel = document.getElementById("panel");
       const bar = document.getElementById("bar");
       const items = [...document.querySelectorAll(".item")];
-      function show(i) {
-        const beat = beats[i];
-        items.forEach((item, n) => item.classList.toggle("on", n === beat.step));
-        bar.style.width = `${((i + 1) / beats.length) * 100}%`;
+      const total = beats.reduce((sum, beat) => sum + beat.dur, 0);
+      function show(beat) {
+        items.forEach((item, n) => {
+          item.classList.toggle("on", n === beat.step);
+          item.classList.toggle("done", beat.step > n);
+        });
+        const card = beat.example
+          ? `<div class="card${beat.weak ? " weak" : ""}"><span class="tag">${beat.tag}</span><p>${beat.example}</p></div>`
+          : "";
         panel.innerHTML = `<div class="fade">
           <h1>${beat.title}</h1>
           <p class="rule">${beat.rule}</p>
-          ${beat.example ? `<div class="card"><span class="tag">${beat.tag}</span><p>${beat.example}</p></div>` : ""}
+          ${card}
           ${beat.full ? `<p class="full">${beat.full}</p>` : ""}
         </div>`;
       }
-      let i = 0;
       const preview = new URLSearchParams(location.search).get("beat");
-      show(preview == null ? 0 : Number(preview));
-      document.body.dataset.ready = "1";
-      if (preview == null) {
-        setInterval(() => {
-          i = (i + 1) % beats.length;
-          show(i);
-        }, hold);
+      if (preview != null) {
+        show(beats[Number(preview)] || beats[0]);
+        bar.style.width = "40%";
+      } else {
+        let index = 0;
+        let elapsed = 0;
+        show(beats[0]);
+        const started = performance.now();
+        function frame(now) {
+          const t = (now - started) / 1000;
+          bar.style.width = `${Math.min(100, (t / total) * 100)}%`;
+          while (index < beats.length - 1 && t >= elapsed + beats[index].dur) {
+            elapsed += beats[index].dur;
+            index += 1;
+            show(beats[index]);
+          }
+          if (t < total) requestAnimationFrame(frame);
+        }
+        requestAnimationFrame(frame);
       }
+      document.body.dataset.ready = "1";
     </script>
   </body>
 </html>

@@ -6,21 +6,23 @@ export const Route = createFileRoute("/example")({
   component: ExamplePage,
 });
 
-const message = `Question: Should I leave my stable job for a smaller one with better hours, if rent is covered for six months?
+const message = `Question: Should I leave a stable job for a smaller one that pays less but fits my hours, if rent is covered for six months?
+Known: Look up job changes, pay, and hours for 15 years. Study, official page, review, news, posts. If you cannot open it, write missing. Mark each line finding or guess.
 Stakes: The pay cut is hard to undo. My partner shares the rent. I decide by March 31.
-Known: Look up job changes, pay, and hours for 15 years. If you cannot open it, write missing.
-Against: The strongest case for staying, and whether a source I can open supports it.
-Middle: Try the new hours for 30 days. Do not quit yet. Check the rent on day 30.
-I will open one source before I trust a number. Do not choose for me.`;
+Against: The strongest case for staying, and whether a source I can open supports it. What fact would make me stay?
+Middle: Try the new hours for 30 days. Do not quit yet. I look again on day 30.
+I will open one source before I trust a number. Do not choose for me. I will come back with what I did, and what the plan got wrong.`;
 
 const chapters = [
-  { t: 0, name: "The choice", line: "A stable job, or a smaller one with better hours. Rent is covered for six months." },
-  { t: 7.5, name: "Question", line: "Should I leave my stable job for a smaller one with better hours, if rent is covered for six months?" },
-  { t: 15, name: "Stakes", line: "The pay cut is hard to undo. My partner shares the rent. I have to decide by March 31." },
-  { t: 22.5, name: "Look it up", line: "Look up job changes, pay, and hours for 15 years. If you cannot open the page, write missing." },
-  { t: 30, name: "Other side", line: "What is the strongest case for staying, and does a source I can open support it?" },
-  { t: 37.5, name: "Next step", line: "Try the new hours for 30 days. Do not quit yet. I will check the rent on day 30." },
-  { t: 45, name: "The message", line: "All five lines, ready to paste. Then open one source before you trust a number." },
+  { t: 0, name: "The aim", line: "One job, three heights. Each height keeps the lines from the one before it." },
+  { t: 8.5, name: "Do not send this", line: "“Use PhD-level knowledge.” Nothing in it can be no. It only changes the voice." },
+  { t: 17, name: "PhD", line: "Should I leave a stable job for a smaller one that pays less but fits my hours, if rent is covered for six months?" },
+  { t: 25.5, name: "The record", line: "Look up job changes, pay, and hours for 15 years. Missing if you cannot open it. Finding or guess." },
+  { t: 34, name: "Doctorate", line: "The pay cut, the partner who shares the rent, and March 31. The reply is allowed to say stay." },
+  { t: 42.5, name: "The other side", line: "The strongest case for staying, and the fact that would make you stay." },
+  { t: 51, name: "Above a doctorate", line: "Thirty days at the new hours. Open one source. If the line does not match the page, the line is wrong." },
+  { t: 59.5, name: "The message", line: "Every height, labeled, in one reading." },
+  { t: 76.5, name: "Now you", line: "Pause. Keep every line. Change only the choice." },
 ] as const;
 
 function ExamplePage() {
@@ -52,9 +54,9 @@ function ExamplePage() {
     <div className="flex flex-col gap-8">
       <header className="max-w-2xl">
         <p className="text-xs font-semibold uppercase tracking-widest text-mark">Example</p>
-        <h1 className="mt-2 font-display text-4xl font-semibold tracking-tight sm:text-5xl">Watch one ask, filled in.</h1>
+        <h1 className="mt-2 font-display text-4xl font-semibold tracking-tight sm:text-5xl">Watch one ask, at three heights.</h1>
         <p className="mt-3 text-lg leading-relaxed text-muted">
-          One job choice, line by line, with a soft tune under it. Jump to a line, pause, and use that sentence on your own question. Nothing is sent.
+          The same job, in time with the music. First the ask that cannot be wrong, then a PhD, a doctorate, and above that. Each height keeps the last. Nothing is sent.
         </p>
       </header>
 
@@ -67,11 +69,11 @@ function ExamplePage() {
         poster="/example-poster.jpg"
         onTimeUpdate={(event) => setAt(event.currentTarget.currentTime)}
       >
-        <source src="/example.mp4?v=6" type="video/mp4" />
+        <source src="/example.mp4?v=8" type="video/mp4" />
       </video>
 
       <div className="flex flex-col gap-3">
-        <h2 className="font-display text-2xl font-semibold tracking-tight">Jump to a line</h2>
+        <h2 className="font-display text-2xl font-semibold tracking-tight">Jump to a height</h2>
         <ol className="flex flex-col gap-2">
           {chapters.map((chapter, index) => {
             const on = chapter.name === current.name;

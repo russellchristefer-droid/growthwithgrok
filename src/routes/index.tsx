@@ -29,7 +29,7 @@ function Home() {
           </h1>
           <p className="max-w-xl font-display text-2xl italic leading-snug text-ink">Ask so you can check the answer.</p>
           <p className="max-w-xl text-base leading-relaxed text-muted">
-            Use it on a job, a move, a treatment, the money, or whether to stay. Read down the page. A better answer is not fancier words. It is a question someone could prove wrong, a case you are allowed to lose, and one source you open yourself.
+            Use it on a job, a move, a treatment, the money, or whether to stay. Read down the page. A better answer is not fancier words. It is a question someone could prove wrong, a case you are allowed to lose, and one source you open yourself. For a team on one hard question, use <Link to="/heavy" className="underline">Heavy</Link>. For work that keeps going in your tools, use <Link to="/heavy" hash="bots" className="underline">Bots</Link>.
           </p>
         </div>
         <GrowthPlate />
