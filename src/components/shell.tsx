@@ -13,17 +13,16 @@ export function AppShell({ children }: { children: ReactNode }) {
   return (
     <div className="relative min-h-screen text-ink">
       <Field />
-      <header className="sticky top-0 z-20 border-b border-ink/15 bg-card pt-[env(safe-area-inset-top)] text-ink">
-        <div className="h-0.5 bg-mark" aria-hidden />
-        <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-6 gap-y-1 px-4 py-2 sm:px-6">
+      <header className="sticky top-0 z-20 bg-ink pt-[env(safe-area-inset-top)] text-mark-ink">
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-8 gap-y-1 px-4 py-2.5 sm:px-6">
           <Link to="/" className="flex min-h-11 min-w-0 items-center gap-2.5">
             <Sprig />
             <span className="flex min-w-0 flex-col leading-none">
-              <span className="truncate font-display text-lg font-semibold tracking-tight sm:text-xl">Growth with Grok</span>
-              <span className="mt-0.5 hidden text-[11px] tracking-wide text-muted sm:block">Five lines. Then open the page.</span>
+              <span className="truncate font-display text-lg font-semibold tracking-tight">Growth with Grok</span>
+              <span className="mt-1 hidden text-[11px] tracking-wide text-mark-ink/70 sm:block">Five lines. Then open the page.</span>
             </span>
           </Link>
-          <nav className="order-3 flex w-full items-center border-t border-line sm:order-none sm:w-auto sm:border-0" aria-label="Sections">
+          <nav className="order-3 flex w-full items-center border-t border-mark-ink/15 sm:order-none sm:w-auto sm:border-0" aria-label="Sections">
             <NavItem to="/heavy">Heavy</NavItem>
             <NavItem to="/learn">Catalog</NavItem>
             <NavItem to="/example">Example</NavItem>
@@ -35,26 +34,24 @@ export function AppShell({ children }: { children: ReactNode }) {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="learn.grok.com, published by SpaceXSI. Opens in a new tab."
-            className="ml-auto flex min-h-11 flex-col items-end justify-center leading-none"
+            className="ml-auto inline-flex min-h-11 items-center text-sm text-mark-ink/80"
           >
-            <span className="text-[10px] font-medium uppercase tracking-[0.18em] text-mark">Their lessons</span>
-            <span className="mt-1 text-sm text-ink">learn.grok.com</span>
+            learn.grok.com
           </a>
         </div>
       </header>
       <main className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-12">{children}</main>
-      <footer className="relative mx-auto max-w-6xl px-4 py-10 sm:px-6">
-        <div className="mb-6 flex items-center gap-3" aria-hidden>
-          <span className="h-px flex-1 bg-line" />
-          <Sprig />
-          <span className="h-px flex-1 bg-line" />
-        </div>
-        <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
-          <div>
-            <p className="font-display text-xl font-semibold tracking-tight">Growth with Grok</p>
-            <p className="mt-1 text-sm text-ink">Five lines. Then open the page.</p>
-            <p className="mt-1 text-sm text-muted">Published by XDruid-I ALPHA LLC. Holder: Christefer Lee Russell-Barnett.</p>
-          </div>
+      <footer className="relative border-t border-line bg-card">
+        <div className="mx-auto flex max-w-6xl flex-col gap-8 px-4 py-10 sm:px-6">
+          <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
+            <div className="flex items-start gap-3">
+              <Sprig />
+              <div>
+                <p className="font-display text-xl font-semibold tracking-tight">Growth with Grok</p>
+                <p className="mt-1 text-sm text-ink">Five lines. Then open the page.</p>
+                <p className="mt-1 text-sm text-muted">Published by XDruid-I ALPHA LLC</p>
+              </div>
+            </div>
           <nav className="flex flex-wrap gap-x-4 gap-y-1 text-sm" aria-label="Footer">
             <Link to="/heavy" className="text-muted">
               Heavy
@@ -76,13 +73,14 @@ export function AppShell({ children }: { children: ReactNode }) {
             </Link>
           </nav>
         </div>
-        <p className="mt-6 max-w-3xl border-t border-line pt-4 text-xs leading-relaxed text-muted">
+        <p className="max-w-3xl border-t border-line pt-4 text-xs leading-relaxed text-muted">
           © 2026 XDruid-I ALPHA LLC. All rights reserved. Not affiliated with SpaceX Super Intelligence LLC, and not part of the lessons at learn.grok.com. Not professional advice.{" "}
           <Link to="/legal" className="underline">
             Legal disclaimer
           </Link>
           .
         </p>
+        </div>
       </footer>
     </div>
   );
@@ -92,9 +90,9 @@ function NavItem({ to, children }: { to: "/heavy" | "/learn" | "/example" | "/pl
   return (
     <Link
       to={to}
-      className="inline-flex min-h-11 items-center border-b-2 border-transparent px-2 text-sm font-medium text-muted sm:px-3"
+      className="inline-flex min-h-11 items-center border-b-2 border-transparent px-2.5 text-sm text-mark-ink/70 sm:px-3"
       activeOptions={{ exact: true }}
-      activeProps={{ className: "inline-flex min-h-11 items-center border-b-2 border-mark px-2 text-sm font-medium text-ink sm:px-3" }}
+      activeProps={{ className: "inline-flex min-h-11 items-center border-b-2 border-mark px-2.5 text-sm font-medium text-mark-ink sm:px-3" }}
     >
       {children}
     </Link>

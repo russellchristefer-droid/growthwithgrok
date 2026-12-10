@@ -47,7 +47,7 @@ const sections = [
   },
   {
     title: "11. Company records",
-    body: "The legal name of the publisher is XDruid-I ALPHA LLC. The holder of the company is Christefer Lee Russell-Barnett. That name is the name used on this Site and in the GitHub repository russellchristefer-droid/growthwithgrok. The lesson text is a record of the company. XDruid-I ALPHA LLC holds an employer identification number. The number is kept with the company records and is not published here. This page does not state a formation state, a registered agent, a street address, or an email address, because those facts are not published on the Site.",
+    body: "The legal name of the publisher is XDruid-I ALPHA LLC. The holder of the company is Christefer Lee Russell-Barnett. That name is stated on this page only. The lesson text is a record of the company. XDruid-I ALPHA LLC holds an employer identification number. The number is kept with the company records and is not published here. This page does not state a formation state, a registered agent, a street address, or an email address, because those facts are not published on the Site.",
   },
   {
     title: "12. Privacy",
@@ -59,8 +59,8 @@ function LegalPage() {
   return (
     <article className="mx-auto flex max-w-2xl flex-col gap-8">
       <header>
-        <p className="text-xs font-semibold uppercase tracking-widest text-mark">XDruid-I ALPHA LLC</p>
-        <h1 className="mt-2 font-display text-4xl font-semibold tracking-tight sm:text-5xl">Legal disclaimer</h1>
+        <p className="kicker">XDruid-I ALPHA LLC</p>
+        <h1 className="mt-2 title">Legal disclaimer</h1>
         <p className="mt-3 text-sm leading-relaxed text-muted">Effective December 10, 2026. Please read this before you use the Site.</p>
       </header>
       {sections.map((section) => (
